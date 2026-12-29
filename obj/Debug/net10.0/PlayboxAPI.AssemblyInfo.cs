@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PlayboxAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7c8b2d435bf6bff289c63f59558298ef4ebc2b7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8096c68372e721c7c23a975385ed7e4ae744edab")]
 [assembly: System.Reflection.AssemblyProductAttribute("PlayboxAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PlayboxAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
